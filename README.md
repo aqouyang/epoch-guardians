@@ -27,6 +27,10 @@ When a new version is out, the title screen shows a banner with a Download butto
 
 To move your progress to another phone, or keep a copy, use **Settings → Save data → Export code**.
 
+## Privacy
+
+The game collects nothing itself. The optional ads come from Google AdMob. Details: [privacy policy](https://aqouyang.github.io/epoch-guardians/privacy/). Contact: support@aqouyang.com.
+
 ## Licence
 
 Copyright 2026 the Epoch Guardians authors. All rights reserved. You may download and play the released builds; redistribution and modification are not permitted. All art, music and sound in the game are original. Fonts: Fredoka and Nunito (SIL Open Font License).
